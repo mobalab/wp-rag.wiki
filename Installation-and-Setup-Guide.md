@@ -9,7 +9,12 @@ This guide will walk you through the process of installing and setting up the WP
    https://github.com/k4200/wp-rag
    ```
 
-2. Navigate to the WordPress plugins page in your admin dashboard and activate the WP RAG plugin.
+2. Upload the plugin to your WordPress installation:
+   - Extract the downloaded source code
+   - Upload the `wp-rag` directory to `<WordPress root>/wp-content/plugins/`
+   - The final path should look like: `<WordPress root>/wp-content/plugins/wp-rag/`
+
+3. Navigate to the WordPress plugins page in your admin dashboard and activate the WP RAG plugin.
 
    <img width="1314" alt="wp-rag-plugin-list" src="https://github.com/user-attachments/assets/51f0d430-ba49-4365-9dfc-8682c25c4301">
 
