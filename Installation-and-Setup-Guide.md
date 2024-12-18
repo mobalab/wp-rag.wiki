@@ -4,10 +4,8 @@ This guide will walk you through the process of installing and setting up the WP
 
 ## Installation
 
-1. Download the plugin source code from the GitHub repository:
-   ```
+1. Download the plugin source code from the GitHub repository:  
    https://github.com/mobalab/wp-rag/releases
-   ```
 
 2. Upload the plugin to your WordPress installation:
    - Extract the downloaded source code
