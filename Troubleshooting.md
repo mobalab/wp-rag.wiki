@@ -14,6 +14,8 @@ After completing the initial setup of WP RAG, the "Import Posts" function may ap
 
 This issue happens when WordPress is configured with the "Plain" permalink structure. When permalinks are set to "Plain", WordPress disables the `/wp-json/` REST API endpoints, causing them to return 404 errors. Since WP RAG relies on these REST API endpoints to import posts from your WordPress site during the background task execution, the import process silently fails without showing any error to the user.
 
+See: [Wordpress JsonAPI - /wp-json/ was not found on this server - Stack Overflow](https://stackoverflow.com/questions/23842235/wordpress-jsonapi-wp-json-was-not-found-on-this-server#comment36703632_23842235)
+
 ### How to Check Your Permalink Settings
 
 1. Log in to your WordPress admin dashboard
