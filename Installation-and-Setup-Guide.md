@@ -2,6 +2,10 @@
 
 This guide will walk you through the process of installing and setting up the WP RAG plugin, which enables RAG (Retrieval-Augmented Generation) functionality using your WordPress post data.
 
+## 📹 Video Walkthrough
+For a visual demonstration of the installation and setup process, watch our step-by-step video guide:
+[**Watch Installation & Setup Demo →**](https://www.loom.com/share/e8784d5bfa89449da64cde2bf0f9c0a9?sid=7c2af4a0-153a-4c0b-9be7-dbb75d04c26e)
+
 ## Installation
 
 1. Download the plugin source code from the GitHub repository:  
